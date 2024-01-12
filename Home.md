@@ -1,7 +1,7 @@
 # **XP Update Status Page**
 
 
-This page is used to to provide status updates on XP versions that are under development.
+This page is used to provide status updates on XP versions that are under development.
 
 
 * v1.0.4 Code name [PRETTY] - Update ready for launch.
