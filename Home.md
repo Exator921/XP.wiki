@@ -7,4 +7,4 @@
 
 
 
-### Update [TINCAN] is postponed to fix textures and environment objects.
+### Update [TINCAN] (aka Android Mobile port) is postponed to fix textures and environment objects.
